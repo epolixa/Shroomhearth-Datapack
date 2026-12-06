@@ -18,6 +18,9 @@ scoreboard objectives add used_goat_horn minecraft.used:minecraft.goat_horn
 # leave_game - tracks when the player leaves the server
 scoreboard objectives add leave_game minecraft.custom:minecraft.leave_game
 
+# detect_afk - global flag to enable afk tag assignment for inactive players
+scoreboard players set detect_afk shroomhearth 1
+
 # player movement scores, used to trigger an advancement and update position trackers
 scoreboard objectives add aviate_one_cm minecraft.custom:minecraft.aviate_one_cm
 scoreboard objectives add boat_one_cm minecraft.custom:minecraft.boat_one_cm
