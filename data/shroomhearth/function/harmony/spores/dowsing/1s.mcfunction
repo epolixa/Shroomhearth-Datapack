@@ -18,4 +18,4 @@ bossbar set shroomhearth:spores_of_dowsing players @a[scores={show_timer_bars=1}
 execute if score spores_of_dowsing shroomhearth.harmony matches ..0 run function shroomhearth:harmony/spores/dowsing/deactivate
 
 # Chance to play particle effect around players
-execute as @r at @s if predicate shroomhearth:harmony/spores_particle_chance run particle minecraft:dust{color:[0.54, 0.75, 0.75], scale: 1} ~ ~1 ~ 10 10 10 0.01 1 force
+execute as @r at @s if predicate shroomhearth:harmony/spores_particle_chance run particle minecraft:dust{color:[0.45, 0.64, 0.64], scale: 1} ~ ~1 ~ 10 10 10 0.01 1 force

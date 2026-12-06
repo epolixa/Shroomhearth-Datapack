@@ -11,10 +11,10 @@ scoreboard players add spores_of_dowsing shroomhearth.harmony 3600
 execute store result bossbar shroomhearth:spores_of_dowsing max run scoreboard players get spores_of_dowsing shroomhearth.harmony
 
 # Update the attribution for bossbar
-bossbar set shroomhearth:spores_of_dowsing name [{"color":"#8abfbf","translate":"event.shroomhearth.spores_of_dowsing"},{"color":"white","text":" - "},{"selector": "@s"}]
+bossbar set shroomhearth:spores_of_dowsing name [{"color":"#72a3a3","translate":"event.shroomhearth.spores_of_dowsing"},{"color":"white","text":" - "},{"selector": "@s"}]
 
 # Announce extension
-tellraw @a [{"color":"#8abfbf","text":"["},{"translate":"event.shroomhearth.spores_of_dowsing","hover_event":{"action":"show_text","value":{"translate":"event.shroomhearth.spores_of_dowsing.tooltip"}}},{"text":"]"},{"color":"white","text":" were dispersed by "},{"selector":"@s"}]
+tellraw @a [{"color":"#72a3a3","text":"["},{"translate":"event.shroomhearth.spores_of_dowsing","hover_event":{"action":"show_text","value":{"translate":"event.shroomhearth.spores_of_dowsing.tooltip"}}},{"text":"]"},{"color":"white","text":" were dispersed by "},{"selector":"@s"}]
 
 # Play sound 
 execute as @a at @s run playsound block.beacon.power_select player @s ~ ~ ~ 1 1.75

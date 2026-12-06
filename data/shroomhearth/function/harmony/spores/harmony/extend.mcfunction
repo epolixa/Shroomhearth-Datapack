@@ -11,10 +11,10 @@ scoreboard players add spores_of_harmony shroomhearth.harmony 3600
 execute store result bossbar shroomhearth:spores_of_harmony max run scoreboard players get spores_of_harmony shroomhearth.harmony
 
 # Update the attribution for bossbar
-bossbar set shroomhearth:spores_of_harmony name [{"color":"#8abfbf","translate":"event.shroomhearth.spores_of_harmony"},{"color":"white","text":" - "},{"selector": "@s"}]
+bossbar set shroomhearth:spores_of_harmony name [{"color":"#d3e6e6","translate":"event.shroomhearth.spores_of_harmony"},{"color":"white","text":" - "},{"selector": "@s"}]
 
 # Announce extension
-tellraw @a [{"color":"#8abfbf","text":"["},{"translate":"event.shroomhearth.spores_of_harmony","hover_event":{"action":"show_text","value":{"translate":"event.shroomhearth.spores_of_harmony.tooltip"}}},{"text":"]"},{"color":"white","translate":"event.shroomhearth.spores.activate"},{"selector":"@s"}]
+tellraw @a [{"color":"#d3e6e6","text":"["},{"translate":"event.shroomhearth.spores_of_harmony","hover_event":{"action":"show_text","value":{"translate":"event.shroomhearth.spores_of_harmony.tooltip"}}},{"text":"]"},{"color":"white","translate":"event.shroomhearth.spores.activate"},{"selector":"@s"}]
 
 # Play sound
 execute as @a at @s run playsound block.beacon.power_select player @s ~ ~ ~ 1 1.8
