@@ -12,6 +12,13 @@ loot give @s[scores={repairable=1..}] loot shroomhearth:stories/relics/guardians
 tag @s[scores={repairable=1..}] add repaired
 scoreboard players reset @s repairable
 
+# harmony crown
+execute store result score @s repairable run clear @s minecraft:diamond_helmet[custom_data={"shroomhearth_id":"harmony_crown"}] 0
+clear @s[scores={repairable=1..}] minecraft:diamond_helmet[custom_data={"shroomhearth_id":"harmony_crown"}] 1
+loot give @s[scores={repairable=1..}] loot shroomhearth:stories/relics/harmony_crown
+tag @s[scores={repairable=1..}] add repaired
+scoreboard players reset @s repairable
+
 # harmony pickaxe
 execute store result score @s repairable run clear @s #minecraft:pickaxes[custom_data={"shroomhearth_id":"harmony_pickaxe"}] 0
 clear @s[scores={repairable=1..}] #minecraft:pickaxes[custom_data={"shroomhearth_id":"harmony_pickaxe"}] 1
