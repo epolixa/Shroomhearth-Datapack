@@ -14,13 +14,17 @@
                   "translate": "item.shroomhearth.harmony_crown"
                 },
                 "minecraft:item_model": "shroomhearth:harmony_crown",
+                "minecraft:equippable": {
+                  "slot": "head",
+                  "asset_id": "shroomhearth:harmony_crown"
+                },
                 "minecraft:rarity": "epic",
                 "minecraft:enchantments": {
                   "shroomhearth:stories/harmonic_bloom": 1
                 },
                 "minecraft:lore": [
                   {
-                    "fallback": "A Fungaian Artifact that doubles the wearer's chance of growing Harmony Caps.",
+                    "fallback": "A Fungaian Artifact that increases the wearer's chance of growing Harmony Caps.",
                     "translate": "item.shroomhearth.harmony_crown.lore"
                   }
                 ],
