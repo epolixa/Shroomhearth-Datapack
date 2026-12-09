@@ -4,7 +4,7 @@
     "translate": "enchantment.shroomhearth.harmonic_bloom",
     "color": "#13bbbb"
   },
-  "supported_items": "minecraft:diamond_helmet",
+  "supported_items": "#minecraft:enchantable/head_armor",
   "weight": 1,
   "max_level": 1,
   "anvil_cost": 5,
