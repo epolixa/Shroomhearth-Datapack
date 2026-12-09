@@ -5,7 +5,7 @@
       "conditions": {
         "player": {
           "type": "minecraft:inverted",
-          "term": "shroomhearth:is_active"
+          "term": "shroomhearth:any_input"
         }
       }
     }
