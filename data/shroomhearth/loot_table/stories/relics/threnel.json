@@ -22,12 +22,8 @@
                                 },
                                 "minecraft:lore": [
                                     {
-                                        "fallback": "A treasured heirloom of Briskasin ice-craft carrying a radiant",
-                                        "translate": "item.shroomhearth.threnel.lore.0"
-                                    },
-                                    {
-                                        "fallback": "memory.",
-                                        "translate": "item.shroomhearth.threnel.lore.1"
+                                        "fallback": "A treasured heirloom of Briskasin ice-craft carrying a radiant memory.",
+                                        "translate": "item.shroomhearth.threnel.lore"
                                     }
                                 ],
                                 "minecraft:custom_data": {

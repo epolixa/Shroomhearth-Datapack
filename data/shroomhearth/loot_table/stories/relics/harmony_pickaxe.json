@@ -20,12 +20,8 @@
                                 },
                                 "minecraft:lore": [
                                     {
-                                        "fallback": "A Fungaian Artifact that",
-                                        "translate": "item.shroomhearth.harmony_pickaxe.lore.0"
-                                    },
-                                    {
-                                        "fallback": "mines faster near other players.",
-                                        "translate": "item.shroomhearth.harmony_pickaxe.lore.1"
+                                        "fallback": "A Fungaian Artifact that mines faster near other players.",
+                                        "translate": "item.shroomhearth.harmony_pickaxe.lore"
                                     }
                                 ],
                                 "minecraft:custom_data": {
