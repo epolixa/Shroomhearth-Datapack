@@ -1,0 +1,23 @@
+{
+  "description": {
+    "fallback": "Harmonic Bloom",
+    "translate": "enchantment.shroomhearth.harmonic_bloom",
+    "color": "#13bbbb"
+  },
+  "supported_items": "#minecraft:enchantable/head_armor",
+  "weight": 1,
+  "max_level": 1,
+  "anvil_cost": 5,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 25
+  },
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 25
+  },
+  "slots": [
+    "head"
+  ],
+  "effects": {}
+}

@@ -17,16 +17,8 @@
                 "minecraft:item_model": "shroomhearth:suspicious_candy",
                 "minecraft:lore": [
                   {
-                    "fallback": "A sinister sweet pilfered from the shadows.",
-                    "translate": "item.shroomhearth.suspicious_candy.lore.0"
-                  },
-                  {
-                    "fallback": "Tasting it may twist the senses and instill a",
-                    "translate": "item.shroomhearth.suspicious_candy.lore.1"
-                  },
-                  {
-                    "fallback": "mischievous intent.",
-                    "translate": "item.shroomhearth.suspicious_candy.lore.2"
+                    "fallback": "A sinister sweet pilfered from the shadows. Tasting it may twist the senses and instill a mischievous intent.",
+                    "translate": "item.shroomhearth.suspicious_candy.lore"
                   }
                 ],
                 "minecraft:consumable": {

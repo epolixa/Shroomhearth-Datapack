@@ -20,12 +20,8 @@
                                 },
                                 "minecraft:lore": [
                                     {
-                                        "fallback": "A Fungaian Artifact that",
-                                        "translate": "item.shroomhearth.harmony_sword.lore.0"
-                                    },
-                                    {
-                                        "fallback": "deals extra damage near other players.",
-                                        "translate": "item.shroomhearth.harmony_sword.lore.1"
+                                        "fallback": "A Fungaian Artifact that deals extra damage near other players.",
+                                        "translate": "item.shroomhearth.harmony_sword.lore"
                                     }
                                 ],
                                 "minecraft:custom_data": {

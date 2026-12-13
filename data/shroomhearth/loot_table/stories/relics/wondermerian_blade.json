@@ -22,12 +22,8 @@
                                 },
                                 "minecraft:lore": [
                                     {
-                                        "fallback": "A ceremonial dagger traditionally bestowed upon the most",
-                                        "translate": "item.shroomhearth.wondermerian_blade.lore.0"
-                                    },
-                                    {
-                                        "fallback": "illustrious of Wondermerian aristocrats.",
-                                        "translate": "item.shroomhearth.wondermerian_blade.lore.1"
+                                        "fallback": "A ceremonial dagger traditionally bestowed upon the most illustrious of Wondermerian aristocrats.",
+                                        "translate": "item.shroomhearth.wondermerian_blade.lore"
                                     }
                                 ],
                                 "minecraft:custom_data": {

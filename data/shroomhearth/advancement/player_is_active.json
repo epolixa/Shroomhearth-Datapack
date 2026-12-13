@@ -3,7 +3,7 @@
     "player_move": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": "shroomhearth:is_active"
+        "player": "shroomhearth:any_input"
       }
     }
   },

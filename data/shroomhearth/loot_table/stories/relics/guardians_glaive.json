@@ -22,12 +22,8 @@
                                 },
                                 "minecraft:lore": [
                                     {
-                                        "fallback": "Fallen heroes of ancient times wielded this weapon against their",
-                                        "translate": "item.shroomhearth.guardians_glaive.lore.0"
-                                    },
-                                    {
-                                        "fallback": "OverLords.",
-                                        "translate": "item.shroomhearth.guardians_glaive.lore.1"
+                                        "fallback": "Fallen heroes of ancient times wielded this weapon against their OverLords.",
+                                        "translate": "item.shroomhearth.guardians_glaive.lore"
                                     }
                                 ],
                                 "minecraft:custom_data": {
