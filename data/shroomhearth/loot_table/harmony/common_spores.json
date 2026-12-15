@@ -28,6 +28,10 @@
         },
         {
           "type": "minecraft:loot_table",
+          "value": "shroomhearth:harmony/spores/saturation"
+        },
+        {
+          "type": "minecraft:loot_table",
           "value": "shroomhearth:harmony/spores/insomnia"
         }
       ],

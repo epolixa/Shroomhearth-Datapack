@@ -116,3 +116,10 @@ clear @s[scores={repairable=1..}] #shroomhearth:harmony/spores[custom_data={"shr
 loot give @s[scores={repairable=1..}] loot shroomhearth:harmony/spores/swiftness
 tag @s[scores={repairable=1..}] add repaired
 scoreboard players reset @s repairable
+
+# spores of saturation
+execute store result score @s repairable run clear @s #shroomhearth:harmony/spores[custom_data={"shroomhearth_id":"spores_of_saturation"}] 0
+clear @s[scores={repairable=1..}] #shroomhearth:harmony/spores[custom_data={"shroomhearth_id":"spores_of_saturation"}] 1
+loot give @s[scores={repairable=1..}] loot shroomhearth:harmony/spores/saturation
+tag @s[scores={repairable=1..}] add repaired
+scoreboard players reset @s repairable

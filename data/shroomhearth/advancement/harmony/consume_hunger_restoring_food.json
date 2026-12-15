@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "consume_hunger_restoring_food": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "#shroomhearth:harmony/hunger_restoring_food"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "shroomhearth:harmony/advancement_reward/consume_hunger_restoring_food"
+  }
+}

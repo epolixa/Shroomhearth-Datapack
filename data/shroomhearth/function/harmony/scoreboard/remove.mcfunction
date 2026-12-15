@@ -37,3 +37,4 @@ scoreboard players reset spores_of_leaping shroomhearth.harmony
 scoreboard players reset spores_of_peace shroomhearth.harmony
 scoreboard players reset spores_of_swiftness shroomhearth.harmony
 scoreboard players reset spores_of_strength shroomhearth.harmony
+scoreboard players reset spores_of_saturation shroomhearth.harmony

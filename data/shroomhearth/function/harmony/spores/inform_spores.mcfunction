@@ -19,6 +19,7 @@ execute if score spores_of_rushing shroomhearth.harmony matches 1.. run data mod
 execute if score spores_of_spookiness shroomhearth.harmony matches 1.. run data modify storage shroomhearth:harmony tooltip.text append value [{"color":"#493348","translate":"event.shroomhearth.spores_of_spookiness"},{"text":" "},{"color":"gray","score":{"name":"spores_of_spookiness","objective":"shroomhearth.harmony"}},{"color":"gray","text":"s"}]
 execute if score spores_of_strength shroomhearth.harmony matches 1.. run data modify storage shroomhearth:harmony tooltip.text append value [{"color":"#FFC700","translate":"event.shroomhearth.spores_of_strength"},{"text":" "},{"color":"gray","score":{"name":"spores_of_strength","objective":"shroomhearth.harmony"}},{"color":"gray","text":"s"}]
 execute if score spores_of_swiftness shroomhearth.harmony matches 1.. run data modify storage shroomhearth:harmony tooltip.text append value [{"color":"#33EBFF","translate":"event.shroomhearth.spores_of_swiftness"},{"text":" "},{"color":"gray","score":{"name":"spores_of_swiftness","objective":"shroomhearth.harmony"}},{"color":"gray","text":"s"}]
+execute if score spores_of_saturation shroomhearth.harmony matches 1.. run data modify storage shroomhearth:harmony tooltip.text append value [{"color":"#F82421","translate":"event.shroomhearth.spores_of_saturation"},{"text":" "},{"color":"gray","score":{"name":"spores_of_saturation","objective":"shroomhearth.harmony"}},{"color":"gray","text":"s"}]
 
 
 # Inform players if there are any active favors when logging in
