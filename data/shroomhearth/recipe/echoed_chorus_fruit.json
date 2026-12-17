@@ -1,12 +1,17 @@
 {
-    "type": "minecraft:crafting_shapeless",
+    "type": "minecraft:crafting_shaped",
     "category": "misc",
-    "ingredients": [
-        "minecraft:echo_shard",
-        "minecraft:chorus_fruit"
+    "key": {
+        "c": "minecraft:chorus_fruit",
+        "e": "minecraft:echo_shard"
+    },
+    "pattern": [
+        " c ",
+        "cec",
+        " c "
     ],
     "result": {
-        "count": 1,
+        "count": 4,
         "id": "minecraft:chorus_fruit",
         "components": {
             "!minecraft:use_cooldown": {},
