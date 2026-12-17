@@ -1,0 +1,17 @@
+{
+  "type": "crafting_shaped",
+  "group": "soul_torch",
+  "key": {
+    "t": "minecraft:torch",
+    "s": "#minecraft:soul_fire_base_blocks"
+  },
+  "pattern": [
+    " t ",
+    "tst",
+    " t "
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:soul_torch"
+  }
+}
