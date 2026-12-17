@@ -7,8 +7,8 @@ tellraw @a[tag=debug_shroomhearth] [{"text":"[shroomhearth:advancement_reward/pl
 # Reset player_inactive
 scoreboard players reset @s player_inactive
 
-# Remove afk tag
-tag @s[tag=afk] remove afk
+# Unset afk status
+function shroomhearth:unset_afk
 
 # Reset distance scores and update echoes position storage
 execute if predicate shroomhearth:move_one_cm run function shroomhearth:player_move_one_cm
