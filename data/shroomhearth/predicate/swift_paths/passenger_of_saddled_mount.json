@@ -1,14 +1,33 @@
 {
-    "type": "minecraft:entity_properties",
-    "entity": "this",
-    "predicate": {
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
         "minecraft:vehicle": {
-            "minecraft:entity_type": "#shroomhearth:mounts",
-            "minecraft:slots": {
-                "saddle": {
-                    "items": "minecraft:saddle"
-                }
+          "minecraft:entity_type": "#shroomhearth:mounts",
+          "minecraft:slots": {
+            "saddle": {
+              "items": "minecraft:saddle"
             }
+          }
         }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:vehicle": {
+          "minecraft:entity_type": "#shroomhearth:mounts",
+          "minecraft:slots": {
+            "armor.body": {
+              "items": "#minecraft:harnesses"
+            }
+          }
+        }
+      }
     }
+  ]
 }

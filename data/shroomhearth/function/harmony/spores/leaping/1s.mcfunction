@@ -7,6 +7,12 @@ tellraw @a[tag=debug_harmony] [{"text":"[shroomhearth:harmony/spores/leaping/1s]
 # Apply Spores of Leaping to any players who don't have it
 execute as @a[tag=!spores_of_leaping] run function shroomhearth:harmony/spores/leaping/apply
 
+# Remove Spores of Leaping from mounts no longer ridden by a player
+execute as @e[type=#shroomhearth:mounts,tag=spores_of_leaping,predicate=!shroomhearth:swift_paths/saddled_mount_with_player_passenger] run function shroomhearth:harmony/spores/leaping/remove
+
+# Apply Spores of Leaping to mounts currently ridden by players
+execute as @a[predicate=shroomhearth:swift_paths/passenger_of_saddled_mount] on vehicle if entity @s[tag=!spores_of_leaping] run function shroomhearth:harmony/spores/leaping/apply
+
 # Reduce timer for Spores of Leaping
 scoreboard players remove spores_of_leaping shroomhearth.harmony 1
 

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    "shroomhearth:swift_paths/wearing_mount_equipment",
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:entity_type": "#shroomhearth:mounts",
+        "minecraft:passenger": {
+          "minecraft:entity_type": "minecraft:player"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:slots": {
+          "saddle": {
+            "items": "minecraft:saddle"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:slots": {
+          "armor.body": {
+            "items": "#minecraft:harnesses"
+          }
+        }
+      }
+    }
+  ]
+}
