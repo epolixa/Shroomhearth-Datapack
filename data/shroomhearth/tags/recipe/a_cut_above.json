@@ -1,5 +1,6 @@
 ﻿{
   "values": [
+    "#shroomhearth:rabbit_hide_from_leather_armor",
     "shroomhearth:stonecutting/acacia/acacia_fence_from_acacia_log",
     "shroomhearth:stonecutting/acacia/acacia_fence_from_acacia_wood",
     "shroomhearth:stonecutting/acacia/acacia_fence_from_stripped_acacia_log",
@@ -208,10 +209,6 @@
     "shroomhearth:stonecutting/jungle/stripped_jungle_log_from_jungle_log",
     "shroomhearth:stonecutting/jungle/stripped_jungle_wood_from_jungle_log",
     "shroomhearth:stonecutting/jungle/stripped_jungle_wood_from_jungle_wood",
-    "shroomhearth:stonecutting/leather_armor/leather_from_leather_boots",
-    "shroomhearth:stonecutting/leather_armor/leather_from_leather_chestplate",
-    "shroomhearth:stonecutting/leather_armor/leather_from_leather_helmet",
-    "shroomhearth:stonecutting/leather_armor/leather_from_leather_leggings",
     "shroomhearth:stonecutting/mangrove/mangrove_fence_from_mangrove_log",
     "shroomhearth:stonecutting/mangrove/mangrove_fence_from_mangrove_wood",
     "shroomhearth:stonecutting/mangrove/mangrove_fence_from_stripped_mangrove_log",
@@ -278,6 +275,10 @@
     "shroomhearth:stonecutting/packed_mud/mud_brick_stairs_from_packed_mud",
     "shroomhearth:stonecutting/packed_mud/mud_brick_wall_from_packed_mud",
     "shroomhearth:stonecutting/packed_mud/mud_bricks_from_packed_mud",
+    "shroomhearth:stonecutting/snow/snow_brick_slab_from_snow_block",
+    "shroomhearth:stonecutting/snow/snow_brick_stairs_from_snow_block",
+    "shroomhearth:stonecutting/snow/snow_brick_wall_from_snow_block",
+    "shroomhearth:stonecutting/snow/snow_bricks_from_snow_block",
     "shroomhearth:stonecutting/pale_oak/pale_oak_fence_from_pale_oak_log",
     "shroomhearth:stonecutting/pale_oak/pale_oak_fence_from_pale_oak_wood",
     "shroomhearth:stonecutting/pale_oak/pale_oak_fence_from_stripped_pale_oak_log",

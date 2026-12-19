@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "entity_killed_afk_player": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_tags": {
+              "all_of": [
+                "afk"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "shroomhearth:advancement_reward/entity_killed_afk_player"
+  }
+}

@@ -28,11 +28,11 @@
         },
         {
           "type": "minecraft:loot_table",
-          "value": "shroomhearth:harmony/spores/insomnia"
+          "value": "shroomhearth:harmony/spores/saturation"
         },
         {
           "type": "minecraft:loot_table",
-          "value": "shroomhearth:harmony/spores/clemency"
+          "value": "shroomhearth:harmony/spores/insomnia"
         }
       ],
       "rolls": 1.0

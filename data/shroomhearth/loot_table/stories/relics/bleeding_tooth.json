@@ -22,20 +22,8 @@
                 },
                 "minecraft:lore": [
                   {
-                    "fallback": "A pale axe weeping with sticky, scarlet sap.",
-                    "translate": "item.shroomhearth.bleeding_tooth.lore.0"
-                  },
-                  {
-                    "fallback": "Forever stained by felling an invasive, arboreal",
-                    "translate": "item.shroomhearth.bleeding_tooth.lore.1"
-                  },
-                  {
-                    "fallback": "fungus, its blade embeds festering spores that",
-                    "translate": "item.shroomhearth.bleeding_tooth.lore.2"
-                  },
-                  {
-                    "fallback": "erupt in violent irritation.",
-                    "translate": "item.shroomhearth.bleeding_tooth.lore.3"
+                    "fallback": "A pale axe weeping with sticky, scarlet sap. Forever stained by felling an invasive, arboreal fungus, its blade embeds festering spores that erupt in violent irritation.",
+                    "translate": "item.shroomhearth.bleeding_tooth.lore"
                   }
                 ],
                 "minecraft:custom_data": {

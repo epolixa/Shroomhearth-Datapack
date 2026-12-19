@@ -6,3 +6,6 @@ tellraw @a[tag=debug_shroomhearth] [{"text":"[shroomhearth:set_afk] "},{"selecto
 
 # Add afk tag
 tag @s add afk
+
+# Send message to the player
+tellraw @s [{"text":"You are now AFK"}]

@@ -14,9 +14,6 @@ execute if score spores_of_armor shroomhearth.harmony matches 1.. run function s
 
 # Burn Damage Resistance
 
-# Clemency
-execute if score spores_of_clemency shroomhearth.harmony matches 1.. run function shroomhearth:harmony/spores/clemency/1s
-
 # Dowsing
 execute if score spores_of_dowsing shroomhearth.harmony matches 1.. run function shroomhearth:harmony/spores/dowsing/1s
 
@@ -60,6 +57,12 @@ execute if score spores_of_swiftness shroomhearth.harmony matches 1.. run functi
 # Strength
 execute if score spores_of_strength shroomhearth.harmony matches 1.. run function shroomhearth:harmony/spores/strength/1s
 
+# Saturation
+execute if score spores_of_saturation shroomhearth.harmony matches 1.. run function shroomhearth:harmony/spores/saturation/1s
+
+# Harmony
+execute if score spores_of_harmony shroomhearth.harmony matches 1.. run function shroomhearth:harmony/spores/harmony/1s
+
 # Continuity
 execute if score spores_of_continuity shroomhearth.harmony matches 1.. run function shroomhearth:harmony/spores/continuity/1s
 
@@ -85,11 +88,13 @@ execute unless score spores_of_health shroomhearth.harmony matches 1.. as @a[tag
 
 # Leaping
 execute unless score spores_of_leaping shroomhearth.harmony matches 1.. as @a[tag=spores_of_leaping] run function shroomhearth:harmony/spores/leaping/remove
+execute unless score spores_of_leaping shroomhearth.harmony matches 1.. as @e[type=#shroomhearth:mounts,tag=spores_of_leaping] run function shroomhearth:harmony/spores/leaping/remove
 
 # Respiration
 
 # Speed
 execute unless score spores_of_swiftness shroomhearth.harmony matches 1.. as @a[tag=spores_of_swiftness] run function shroomhearth:harmony/spores/swiftness/remove
+execute unless score spores_of_swiftness shroomhearth.harmony matches 1.. as @e[type=#shroomhearth:mounts,tag=spores_of_swiftness] run function shroomhearth:harmony/spores/swiftness/remove
 
 # Strength
 execute unless score spores_of_strength shroomhearth.harmony matches 1.. as @a[tag=spores_of_strength] run function shroomhearth:harmony/spores/strength/remove

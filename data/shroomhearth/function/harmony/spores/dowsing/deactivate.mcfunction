@@ -8,7 +8,7 @@ tellraw @a[tag=debug_harmony] [{"text":"[shroomhearth:harmony/spores/dowsing/dea
 bossbar remove shroomhearth:spores_of_dowsing
 
 # Announce expiration
-tellraw @a [{"color":"#8abfbf","text":"["},{"translate":"event.shroomhearth.spores_of_dowsing","hover_event":{"action":"show_text","value":{"translate":"event.shroomhearth.spores_of_dowsing.tooltip"}}},{"text":"]"},{"color":"white","text":" have dissipated"}]
+tellraw @a [{"color":"#72a3a3","text":"["},{"translate":"event.shroomhearth.spores_of_dowsing","hover_event":{"action":"show_text","value":{"translate":"event.shroomhearth.spores_of_dowsing.tooltip"}}},{"text":"]"},{"color":"white","text":" have dissipated"}]
 
 # Play sound 
 execute as @a at @s run playsound block.beacon.deactivate player @s ~ ~ ~ 1 1.75

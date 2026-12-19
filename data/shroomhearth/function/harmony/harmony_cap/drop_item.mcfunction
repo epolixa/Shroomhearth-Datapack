@@ -4,8 +4,8 @@
 tellraw @a[tag=debug_harmony] "[shroomhearth:harmony/harmony_cap/drop_item] dropping harmony cap item"
 
 
-# Spawn an item
-loot spawn ~ ~ ~ loot shroomhearth:harmony/harmony_cap
+# Spawn items
+loot spawn ~ ~ ~ loot shroomhearth:harmony/harmony_cap_entity
 
 # Play a breaking sound effect
 playsound minecraft:block.small_dripleaf.break block @a ~ ~ ~ 1 0.9

@@ -17,6 +17,9 @@ scoreboard objectives remove used_goat_horn
 # leave_game - tracks when the player leaves the server
 scoreboard objectives remove leave_game
 
+# detect_afk - global flag to enable afk tag assignment for inactive players
+scoreboard players reset detect_afk shroomhearth
+
 # player movement scores, used to trigger an advancement and update position trackers
 scoreboard objectives remove aviate_one_cm
 scoreboard objectives remove boat_one_cm

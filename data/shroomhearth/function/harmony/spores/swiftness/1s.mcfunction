@@ -7,6 +7,12 @@ tellraw @a[tag=debug_harmony] [{"text":"[shroomhearth:harmony/spores/swiftness/1
 # Apply Spores of Swiftness to any players who don't have it
 execute as @a[tag=!spores_of_swiftness] run function shroomhearth:harmony/spores/swiftness/apply
 
+# Remove Spores of Swiftness from mounts no longer ridden by a player
+execute as @e[type=#shroomhearth:mounts,tag=spores_of_swiftness,predicate=!shroomhearth:swift_paths/saddled_mount_with_player_passenger] run function shroomhearth:harmony/spores/swiftness/remove
+
+# Apply Spores of Swiftness to mounts currently ridden by players
+execute as @a[predicate=shroomhearth:swift_paths/passenger_of_saddled_mount] on vehicle if entity @s[tag=!spores_of_swiftness] run function shroomhearth:harmony/spores/swiftness/apply
+
 # Reduce timer for Spores of Swiftness
 scoreboard players remove spores_of_swiftness shroomhearth.harmony 1
 

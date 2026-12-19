@@ -22,12 +22,8 @@
                                 },
                                 "minecraft:lore": [
                                     {
-                                        "fallback": "A relic of Wondermerian legend, given to those who proved",
-                                        "translate": "item.shroomhearth.wondermerian_staff.lore.0"
-                                    },
-                                    {
-                                        "fallback": "themselves worthy.",
-                                        "translate": "item.shroomhearth.wondermerian_staff.lore.1"
+                                        "fallback": "A relic of Wondermerian legend, given to those who proved themselves worthy.",
+                                        "translate": "item.shroomhearth.wondermerian_staff.lore"
                                     }
                                 ],
                                 "minecraft:custom_data": {

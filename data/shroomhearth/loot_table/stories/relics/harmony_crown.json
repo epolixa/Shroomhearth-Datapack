@@ -1,0 +1,45 @@
+{
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_helmet",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "fallback": "Harmony Crown",
+                  "translate": "item.shroomhearth.harmony_crown"
+                },
+                "minecraft:item_model": "shroomhearth:harmony_crown",
+                "minecraft:equippable": {
+                  "slot": "head",
+                  "asset_id": "shroomhearth:harmony_crown",
+                  "equip_sound": {
+                    "sound_id": "minecraft:block.small_dripleaf.step"
+                  }
+                },
+                "minecraft:rarity": "epic",
+                "minecraft:enchantments": {
+                  "shroomhearth:stories/harmonic_bloom": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "fallback": "A Fungaian Artifact that increases the wearer's chance of growing Harmony Caps.",
+                    "translate": "item.shroomhearth.harmony_crown.lore"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "shroomhearth_id": "harmony_crown"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

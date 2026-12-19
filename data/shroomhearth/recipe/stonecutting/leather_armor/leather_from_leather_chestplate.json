@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "minecraft:leather_chestplate",
-  "result": {
-    "id": "minecraft:leather",
-    "count": 1
-  }
-}

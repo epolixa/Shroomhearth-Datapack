@@ -18,7 +18,7 @@
                                 },
                                 "minecraft:lore": [
                                     {
-                                        "fallback": "Prevents monsters from spawning",
+                                        "fallback": "Disables PvP and prevents monsters from spawning",
                                         "translate": "event.shroomhearth.spores_of_peace.tooltip"
                                     }
                                 ],
@@ -26,9 +26,6 @@
                                 "minecraft:consumable": {
                                     "consume_seconds": 0.8,
                                     "animation": "crossbow",
-                                    "sound": {
-                                        "sound_id": ""
-                                    },
                                     "has_consume_particles": false
                                 },
                                 "minecraft:max_stack_size": 64,

@@ -1,0 +1,17 @@
+{
+  "type": "crafting_shaped",
+  "group": "copper_torch",
+  "key": {
+    "t": "minecraft:torch",
+    "c": "minecraft:copper_nugget"
+  },
+  "pattern": [
+    " t ",
+    "tct",
+    " t "
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:copper_torch"
+  }
+}

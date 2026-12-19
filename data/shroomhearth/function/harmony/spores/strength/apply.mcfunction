@@ -5,7 +5,7 @@ tellraw @a[tag=debug_harmony] [{"text":"[shroomhearth:harmony/spores/strength/ap
 
 
 # Apply Spores of Strength attribute modifier
-attribute @s minecraft:attack_damage modifier add shroomhearth:spores_of_strength 3 add_value
+attribute @s minecraft:attack_damage modifier add shroomhearth:spores_of_strength 6 add_value
 
 # Tag the player to indicate they have Spores of Strength
 tag @s add spores_of_strength
