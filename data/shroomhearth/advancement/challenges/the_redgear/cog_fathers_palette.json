@@ -480,6 +480,45 @@
 					}
 				}
 			}
+		},
+		"red_concrete_stairs": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:location_check",
+					"predicate": {
+						"block": {
+							"blocks": "minecraft:red_concrete_stairs"
+						}
+					}
+				}
+			}
+		},
+		"red_concrete_slab": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:location_check",
+					"predicate": {
+						"block": {
+							"blocks": "minecraft:red_concrete_slab"
+						}
+					}
+				}
+			}
+		},
+		"red_cushion": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:location_check",
+					"predicate": {
+						"block": {
+							"blocks": "minecraft:red_cushion"
+						}
+					}
+				}
+			}
 		}
 	}
 }
